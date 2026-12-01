@@ -526,12 +526,12 @@ SPECS.push({id:'T8',file:/大聯盟平衡型/,
    carve(b,hold,'野村環球','DM'); addM(b,nm,MIX['野村多元收益'].m);
    n.push('股票型扣除野村鴻運/優質（台灣）；高收益及新興債 50/50；多重資產餘額 50/50'); return finish(b,n)}});
 // T9 富邦優享退（安聯）
-SPECS.push({id:'T9',file:/優享退/,
- parse:(doc)=>({raw:{tw:P(doc,'台灣股票'),us:P(doc,'美國股票'),gs:P(doc,'全球股票'),sec:P(doc,'產業股票'),em:P(doc,'新興市場股票'),eu:P(doc,'歐洲股票'),comp:P(doc,'複合債'),emd:P(doc,'新興市場債'),hy:P(doc,'非投資等級債'),bal:P(doc,'多元資產',{n:1}),cash:P(doc,'現金',{n:1})},
+SPECS.push({id:'T9',file:/優享退/,extraRaw:['ig'],
+ parse:(doc)=>({raw:{tw:P(doc,'台灣股票'),us:P(doc,'美國股票'),gs:P(doc,'全球股票'),sec:P(doc,'產業股票'),em:P(doc,'新興市場股票'),eu:P(doc,'歐洲股票'),comp:P(doc,'複合債'),ig:P(doc,'投資等級債')||0,emd:P(doc,'新興市場債'),hy:P(doc,'非投資等級債'),bal:P(doc,'多元資產',{n:1}),cash:P(doc,'現金',{n:1})},
    hold:table(doc,{nameX:[312,545],numX:[540,575],yMax:240,yMin:60})}),
  calc:({raw:r,hold})=>{const b=B0(),n=[];req(r,n);
    const sh=H(hold,/安聯四季雙收入息/); const rest=r.bal-sh;
-   b.DM=r.us+r.gs+r.eu+rest/2; b.EM=r.em; b.SEC=r.sec; b.TW=r.tw; b.IG=r.comp+rest/2; b.HY=r.hy; b.EMD=r.emd; b.CASH=r.cash;
+   b.DM=r.us+r.gs+r.eu+rest/2; b.EM=r.em; b.SEC=r.sec; b.TW=r.tw; b.IG=r.comp+(r.ig||0)+rest/2; b.HY=r.hy; b.EMD=r.emd; b.CASH=r.cash;
    carve(b,hold,'安聯四季豐收','IG'); carve(b,hold,'安聯四季回報','IG'); b.DM-=0; 
    if(sh){ for(const k in MIX['安聯四季雙收入息'].m) b[k]+=sh*MIX['安聯四季雙收入息'].m[k]; }
    n.push('多元資產扣除四季雙收入息後餘額 50/50'); return finish(b,n)}});
