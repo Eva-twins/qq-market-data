@@ -34,6 +34,8 @@ def parse(html):
         m = DATE.search(tds[-1]) or next((DATE.search(t) for t in tds if DATE.search(t)), None)
         if not m or "人壽" not in " ".join(tds[:3]) and "委託" not in tds[0]:
             continue
+        if tds[0].startswith("類全委帳戶名稱") or len(tds[0]) > 120 or not tds[1].endswith("人壽"):
+            continue
         d = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
         rows.append({"n": tds[0], "i": tds[1], "h": tds[2], "d": d})
     return rows
@@ -45,7 +47,7 @@ def main():
     log("HTTP", r.status_code, "bytes", len(r.content), "enc", r.encoding)
     r.encoding = r.apparent_encoding if not r.encoding or r.encoding.lower() == "iso-8859-1" else r.encoding
     html = r.text
-    m = re.search(r"總共發行\s*(\d+)\s*檔", html)
+    m = re.search(r"總共發行\s*(\d+)\s*檔", BeautifulSoup(html, "html.parser").get_text(" ", strip=True))
     total = int(m.group(1)) if m else None
     log("頁面宣稱總檔數:", total, "| tr:", html.count("<tr"), "| 前 300 字:", re.sub(r"\s+", " ", BeautifulSoup(html, "html.parser").get_text(" ", strip=True))[:300])
     rows = parse(html)
