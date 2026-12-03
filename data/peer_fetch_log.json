@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T09:02+00:00",
+ "at": "2026-12-03T03:53+00:00",
  "log": [
   "U1 OK 2026-10 679KB",
   "U5 OK 2026-10 699KB",
@@ -228,7 +228,7 @@
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MFD00010",
     "status": 200,
-    "len": 14625,
+    "len": 14626,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112231/月報-MFD10-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043855/子標的費用-MFD10-11512.pdf",
@@ -240,7 +240,7 @@
    {
     "page": "https://mlivul.moneydj.com/W/WFV/WFV01.DJHTM?A=MFD00010",
     "status": 200,
-    "len": 14625,
+    "len": 14626,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112231/月報-MFD10-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043855/子標的費用-MFD10-11512.pdf",
