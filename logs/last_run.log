@@ -1,6 +1,7 @@
-ERROR update_mk HTTPSConnectionPool(host='www.sitca.org.tw', port=443): Read timed out. (read timeout=90)
 lia: 找不到最新報告連結（頁面可能改版）
 ins: prm 33 bif 33 latest 2026-09 2026-09 (no change)
+sitca: page default 202610 latest option 202610 todo 3
+sitca: snaps 131 latest 2026-10 fails []
 flow: life 45 2023-01 2026-09 inv 33 2024-01 2026-09
 lia: periods 18 new 0 bad [] latest 2026-10
 fx: months 133 latest 2026-11 {'USD': 32.87, 'AUD': 21.7632, 'CNY': 4.9323, 'EUR': 35.8086}
