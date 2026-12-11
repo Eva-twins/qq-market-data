@@ -1,0 +1,20 @@
+name: probe-ins
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/probe_ins.py", "scripts/ins_urls.txt", ".github/workflows/probe_ins.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install requests
+      - run: python scripts/probe_ins.py
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -f logs/probe_ins.txt; git commit -m "probe ins pages" || exit 0
+          git pull --rebase; git push
