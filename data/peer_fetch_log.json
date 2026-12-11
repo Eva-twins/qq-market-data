@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T03:03+00:00",
+ "at": "2026-12-11T08:26+00:00",
  "log": [
   "U1 OK 2026-10 679KB",
   "U5 OK 2026-10 699KB",
@@ -16,7 +16,7 @@
   "U9 OK 2026-10 654KB",
   "U8 OK 2026-10 673KB",
   "T5 OK 2026-10 583KB",
-  "U19 OK 2026-10 521KB",
+  "U19 OK 2026-11 533KB",
   "T8 非PDF或404 https://www.twfhclife.com.tw/wp-content/uploads/%E6%9C%88%E5%A0%B1-%E8%87%BA%E9%8A%80%E4%B",
   "T8 OK 2026-10 542KB",
   "T4 OK 2026-11 475KB",
@@ -30,8 +30,7 @@
   "T2 OK 2026-11 1208KB",
   "U20 OK 2026-10 680KB",
   "U10 OK 2026-10 490KB",
-  "U18 非PDF或404 https://sklife.moneydj.com/SaveFile/MonthReport/K025/202611-%E5%8F%B0%E6%96%B0%E6%8A%95%E4",
-  "U18 OK 2026-10 502KB",
+  "U18 OK 2026-11 519KB",
   "U3 OK 2026-10 519KB",
   "U17 OK 2026-10 500KB",
   "T1 OK 2026-10 588KB",
@@ -50,7 +49,7 @@
   "U9 解析 2026-10 合計 100.0",
   "U8 解析 2026-10 合計 100.0",
   "T5 解析 2026-10 合計 100.0",
-  "U19 解析 2026-10 合計 100.0",
+  "U19 解析沒有產生結果",
   "T8 解析 2026-10 合計 100.0",
   "T4 解析 2026-11 合計 100.0",
   "T9 解析 2026-10 合計 100.0",
@@ -61,7 +60,7 @@
   "T2 解析 2026-11 合計 100.0",
   "U20 解析 2026-10 合計 100.0",
   "U10 解析 2026-10 合計 100.0",
-  "U18 解析 2026-10 合計 100.0",
+  "U18 解析 2026-11 合計 100.0",
   "U3 解析 2026-10 合計 100.0",
   "U17 解析 2026-10 合計 100.0",
   "T1 解析 2026-10 合計 100.0"
@@ -227,24 +226,22 @@
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MFD00010",
     "status": 200,
-    "len": 14628,
+    "len": 14529,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112231/月報-MFD10-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043855/子標的費用-MFD10-11512.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112237/收益分配組成-MFD10-11510.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261130_043846/帳戶特色-MFD10-11512.pdf"
+     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112237/收益分配組成-MFD10-11510.pdf"
     ],
     "iframes": []
    },
    {
     "page": "https://mlivul.moneydj.com/W/WFV/WFV01.DJHTM?A=MFD00010",
     "status": 200,
-    "len": 14628,
+    "len": 14529,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112231/月報-MFD10-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043855/子標的費用-MFD10-11512.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112237/收益分配組成-MFD10-11510.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261130_043846/帳戶特色-MFD10-11512.pdf"
+     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112237/收益分配組成-MFD10-11510.pdf"
     ],
     "iframes": []
    },
@@ -260,54 +257,53 @@
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MFD00020",
     "status": 200,
-    "len": 15779,
+    "len": 15680,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112322/月報-MFD20-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043941/子標的費用-MFD20-11512.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112351/收益分配組成-MFD20-11510.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261130_043935/帳戶特色-MFD20-11512.pdf"
+     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112351/收益分配組成-MFD20-11510.pdf"
     ],
     "iframes": []
    },
    {
     "page": "https://mlivul.moneydj.com/W/WFV/WFV01.DJHTM?A=MFD00020",
     "status": 200,
-    "len": 15779,
+    "len": 15680,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112322/月報-MFD20-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043941/子標的費用-MFD20-11512.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112351/收益分配組成-MFD20-11510.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261130_043935/帳戶特色-MFD20-11512.pdf"
+     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112351/收益分配組成-MFD20-11510.pdf"
     ],
     "iframes": []
    },
    {
     "page": "https://mlivul.moneydj.com/main.html?sUrl=%2FW%2FWFV%2FWFV01.DJHTM%3FA%3DMFD00020",
-    "error": "HTTPSConnectionPool(host='mlivul.moneydj.com', port=443): Read timed out. (read timeout=40)"
+    "status": 200,
+    "len": 4529,
+    "links": [],
+    "iframes": []
    }
   ],
   "T1": [
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MDI00010",
     "status": 200,
-    "len": 14393,
+    "len": 14294,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112120/月報-MDI10-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043525/子標的費用-MDI10-11512.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112125/收益分配組成-MDI10-11510.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261130_043534/帳戶特色-MDI10-11512.pdf"
+     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112125/收益分配組成-MDI10-11510.pdf"
     ],
     "iframes": []
    },
    {
     "page": "https://mlivul.moneydj.com/W/WFV/WFV01.DJHTM?A=MDI00010",
     "status": 200,
-    "len": 14393,
+    "len": 14294,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261112_112120/月報-MDI10-11510.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043525/子標的費用-MDI10-11512.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112125/收益分配組成-MDI10-11510.pdf",
-     "https://mlivul.moneydj.com/savefile/discretionary/20261130_043534/帳戶特色-MDI10-11512.pdf"
+     "https://mlivul.moneydj.com/savefile/discretionary/20261112_112125/收益分配組成-MDI10-11510.pdf"
     ],
     "iframes": []
    },
