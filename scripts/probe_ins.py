@@ -14,6 +14,7 @@ for u in urls:
         for m in re.findall(r'(?:src|href)=["\']([^"\']+\.(?:js|json|htm|html|asp|aspx|php)[^"\']*)', t, re.I)[:25]: out.append("ref: " + m)
         txt = re.sub(r'<script.*?</script>|<style.*?</style>', '', t, flags=re.S | re.I)
         txt = re.sub(r'<[^>]+>', ' ', txt); txt = re.sub(r'\s+', ' ', txt)
+        for m in re.findall(r'[^\n]{0,120}(?:iframe|sUrl|DJHTM)[^\n]{0,160}', t)[:15]: out.append("hint: " + m.strip())
         out.append("TEXT: " + txt[:2500])
         out.append("RAW HEAD: " + t[:1500].replace("\n", " "))
     except Exception as e:
