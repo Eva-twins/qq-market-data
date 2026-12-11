@@ -1,0 +1,17 @@
+# 2026-12-11T08:20:57.346516Z
+======================================================================
+https://fund.cathaylife.com.tw/content.html?sUrl=$W$HTML$SELECT]DJHTM
+status=200 type=text/html len=4062
+tr=0 table=0 iframe=1 script=10
+ref: /CustomFile/js/porthole.min.js
+ref: /sysjust/menu.js
+ref: /CustomFile/js/jquery.min.js
+ref: /CustomFile/js/bootstrap.min.js
+ref: /CustomFile/js/bodyScrollLock.js
+ref: /CustomFile/js/vendor/bootstrap-datepicker.js
+ref: /CustomFile/js/app.js
+ref: /w/js/DJURL.js
+ref: /justPlugin/js/polyfill.js
+ref: /sysjust/sysjust.js
+TEXT:  首頁 | 國泰人壽 
+RAW HEAD: <!DOCTYPE html> <html class="no-js" lang="zh-Hant-TW">   <head>     <meta charset="utf-8" />     <meta name="robots" content="noindex" />     <meta http-equiv="content-language" content="zh-TW" />     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />     <meta       name="viewport"       content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1"     />     <meta name="國泰人壽" content="國泰人壽" />     <meta       name="keywords"       content="保險,旅遊險,意外險,健康保險,壽險,儲蓄險,投資型保單"     />     <meta       name="description"       content="保險就選國泰人壽！我們給您全面保障，旅平險、意外險、醫療險、壽險、儲蓄險、投資型保單一應俱全；線上、到府、臨櫃、機場自助、電話、傳真多種通路為您服務。"     />     <meta name="author" content="國泰人壽" />     <title>首頁 | 國泰人壽</title>      <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />     <link rel="icon" type="image/x-icon" href="/favicon.ico" />     <link rel="bookmark" type="image/x-icon" href="/favicon.ico" />      <!-- Common CSS file /begin -->     <link rel="stylesheet" href="/CustomFile/css/GetJustPlugin.css" />     <link rel="stylesheet" href="/CustomFile/css/vendor.css" />     <link rel="stylesheet" href="/CustomFile/css/style.css" />     <script       type="text/javascript"       src="/CustomFile/js/porthole.min.js"     ></script>     <link rel="stylesheet" href="/CustomFile/css/main.css" />     <!-- Common CSS file /end -->      <!-- sysjust -->     <script type="text/javascript" src="/sysjust/menu.js"></script>     <!-- sysju
