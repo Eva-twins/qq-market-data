@@ -1,4 +1,4 @@
-# 2026-12-11T08:20:57.346516Z
+# 2026-12-11T08:22:07.873143Z
 ======================================================================
 https://fund.cathaylife.com.tw/content.html?sUrl=$W$HTML$SELECT]DJHTM
 status=200 type=text/html len=4062
@@ -13,5 +13,83 @@ ref: /CustomFile/js/app.js
 ref: /w/js/DJURL.js
 ref: /justPlugin/js/polyfill.js
 ref: /sysjust/sysjust.js
+hint: <div class="iframe-container">
+hint: <iframe
+hint: ></iframe>
 TEXT:  首頁 | 國泰人壽 
 RAW HEAD: <!DOCTYPE html> <html class="no-js" lang="zh-Hant-TW">   <head>     <meta charset="utf-8" />     <meta name="robots" content="noindex" />     <meta http-equiv="content-language" content="zh-TW" />     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />     <meta       name="viewport"       content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1"     />     <meta name="國泰人壽" content="國泰人壽" />     <meta       name="keywords"       content="保險,旅遊險,意外險,健康保險,壽險,儲蓄險,投資型保單"     />     <meta       name="description"       content="保險就選國泰人壽！我們給您全面保障，旅平險、意外險、醫療險、壽險、儲蓄險、投資型保單一應俱全；線上、到府、臨櫃、機場自助、電話、傳真多種通路為您服務。"     />     <meta name="author" content="國泰人壽" />     <title>首頁 | 國泰人壽</title>      <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />     <link rel="icon" type="image/x-icon" href="/favicon.ico" />     <link rel="bookmark" type="image/x-icon" href="/favicon.ico" />      <!-- Common CSS file /begin -->     <link rel="stylesheet" href="/CustomFile/css/GetJustPlugin.css" />     <link rel="stylesheet" href="/CustomFile/css/vendor.css" />     <link rel="stylesheet" href="/CustomFile/css/style.css" />     <script       type="text/javascript"       src="/CustomFile/js/porthole.min.js"     ></script>     <link rel="stylesheet" href="/CustomFile/css/main.css" />     <!-- Common CSS file /end -->      <!-- sysjust -->     <script type="text/javascript" src="/sysjust/menu.js"></script>     <!-- sysju
+======================================================================
+https://esunlifevul.moneydj.com/main.html?sUrl=%2FW%2FHTML%2FSELECT.DJHTM
+status=200 type=text/html len=4529
+tr=0 table=0 iframe=1 script=24
+ref: Customer/js/jquery-3.7.0.min.js
+ref: Customer/js/bootstrap.min.js
+ref: Customer/js/back-to-top.js
+ref: Customer/js/functions.js
+ref: Customer/js/jquery.flexslider.js
+ref: /config/config.js
+ref: /justPlugin/js/menu.js
+ref: /justPlugin/js/pms.js
+ref: /justPlugin/js/polyfill.js
+hint: <!-- iframe內容start -->
+hint: <iframe id="SysJustIFRAME" name="mypage" style="width: 1px; min-width: 100%; border: 0px;min-height: 560px" scrolling="no"></iframe>
+TEXT:  三商美邦人壽 | 投資型商品專區 --> 
+RAW HEAD: <!DOCTYPE html>  <html lang="zh-tw"><!--<![endif]-->  <head>  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta http-equiv="X-UA-Compatible" content="IE=Edge">  <meta name="format-detection" content="telephone=no"> <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">  <!-- <title>三商美邦人壽 | 投資型商品專區</title> -->  <link rel="shortcut icon" href="Customer/img/favicon.ico"> <link rel="stylesheet" href="Customer/css/normalize.css"> <link rel="stylesheet" href="Customer/css/bootstrap.min.css"> <link rel="stylesheet" href="Customer/css/font-awesome.css"> <link rel="stylesheet" href="Customer/css/main.css"> <link rel="stylesheet" href="Customer/css/flexslider.css">  <script src="Customer/js/jquery-3.7.0.min.js"></script> <!-- <script src="Customer/js/bootstrap.min.js"></script> --> <script src="Customer/js/back-to-top.js"></script> <script src="Customer/js/functions.js"></script> <script src="Customer/js/jquery.flexslider.js"></script>  <!-- sysjust js --> <script src="/JustPlugin/bs/5.0.2/js/GetJustPlugin.djjs?a=90"></script> <script src="/justPlugin/less/getJustPlugin.djjs?a=54"></script> <script type="text/javascript" src="/config/config.js"></script> <script type="text/javascript">     document.title = g_SiteTitle + ' | 投資型商品專區'; </script> <script type="text/javascript" src="/justPlugin/js/menu.js"></script> <script type="text/javascript" src="/justPlugin/js/pms.js"></script> <script type="te
+======================================================================
+https://fund.cathaylife.com.tw/w/js/DJURL.js
+status=200 type=application/javascript len=9661
+tr=0 table=0 iframe=0 script=0
+hint: //		(1) sUrl:¶Ç€JȘșurl
+hint: //		(1) false:­ì¶Ç€JȘș sUrl
+hint: function DJReplaceUrlParam(sUrl,sParam,sValue)
+hint: var newURL = sUrl;
+hint: tmpUrl = oldURL2newURL(sUrl);
+hint: if ( argv[0].toUpperCase().indexOf('.DJHTM') > 0 || argv[0].toUpperCase().indexOf('.ASP.HTM') > 0 )
+hint: //		(1) sUrl:¶Ç€JOld DJ-Cache ŒgȘk, Šp:/z/zc/zcw/zcw_2330_W.djhtm
+hint: function oldURL2newURL(sUrl)
+hint: sUrl = sUrl.toLowerCase();
+hint: if ( sUrl.indexOf('_') > 0 && sUrl.indexOf('?') > 0 )
+hint: else if ( sUrl.indexOf('_') <= 0 )
+hint: newURL = sUrl;
+hint: else if ( sUrl.indexOf('?') > 0 )
+hint: newURL = sUrl;
+hint: headUrl = sUrl.substr(0,sUrl.indexOf('_')+1);	//šú„X°ŃŒÆA€§«eȘșurl
+TEXT:  //replaceŠrŠê(ŠPasp„ÎȘk) function replaceString (s,s1,s2) { if (s.length == 0 || s1.length == 0) return s; // process head if (s.indexOf(s1) == 0) s = s2 + s.substr(s1.length, s.length - s1.length); // process tail if (s.lastIndexOf(s1) == s.length - s2.length) s = s.substr(0, s.length - s1.length) + s2; // process middle var arrS = s.split(s1); if (arrS.length == 1) return s; var result = ""; var nLen = arrS.length; for (i=0 ; i /z/zc/zcw_1101.djhtm // (2). /z/zc/zcw.djhtm?a=2330&ver=2 ---> /z/zc/zcw.djhtm?a=1101&ver=2 // (3). /z/zc/zcw.djhtm ·í¶Ç€JȘșŽÀŽ«°ŃŒÆ€ŁŠsŠbźÉ­Ô,ŠÛ°ÊŽÀŽ«±Œ ---> /z/zc/zcw.djhtm?a=1101 // (4). /z/zc/zcw_2330.djhtm ·í¶Ç€JȘșŽÀŽ«°ŃŒÆ€ŁŠsŠbźÉ­Ô,ŠÛ°ÊŽÀŽ«±Œ ---> /z/zc/zcw.djhtm?a=2330&b=W // °ŃŒÆ»Ą©úĄG // (1) sUrl:¶Ç€JȘșurl // (2) sParam:­nŽÀŽ«Șș°ŃŒÆŠWșÙ,Šp:A or Ver // (3) sValue:­nŽÀŽ«Șș°ŃŒÆ­È,Šp:2330(ȘŃžč) // ¶ÇŠ^­ÈĄG // (1) false:­ì¶Ç€JȘș sUrl // (2) true:ŽÀŽ««áȘș Url function DJReplaceUrlParam(sUrl,sParam,sValue) { var sFlag = 0; var newURL = sUrl; var tmpUrl,headUrl,midUrl; var sAry,sAry1; var i,j ; var argv = DJReplaceUrlParam.arguments; var argc = DJReplaceUrlParam.arguments.length; if( argc 0 ) { sAry1 = sAry[i].split('='); if( sAry1[0].toUpperCase() == sParam.toUpperCase() ) { if( i != sAry.length-1 ) newURL = newURL + sAry1[0] + '=' + sValue + '&'; else newURL = newURL + sAry1[0] + '=' + sValue; sFlag = 1; } else { if( i != sAry.length-1 ) newURL = newURL + sAry1[0] + '=' + sAry1[1] + '&'; else newURL = newURL + sAry1[0] + '=' + sAry1[1]; } } } } if (sFlag == 0) { if ( newURL.indexOf('?') > 0 ) newURL = newURL + '&' + sParam + '=' + sValue; else newURL = newURL + '?' + sParam + '=' + sValue; } else if (sFlag == 2) newURL = newURL + sParam + '=' + sValue; return newURL; } // „ŰȘșĄG­«ČŐ,Šê±” ·sȘșurl // œdšÒĄG // (1) DJMakeURL('/z/zc/zcw/zcw.djhtm','A','2330','B','W') --> '/z/zc/zcw/zcw.djhtm?A=2330&B=W' // °ŃŒÆ»Ą©úĄG // (1) sPage:¶Ç€JȘș­n­«ČŐșô­¶ȘșŹÛčïžôź|ŠWșÙ, Šp:/z/zc/zcw/zcw.djhtm // (2) §Q„Î argv & argc °ŃŒÆ, ĆȘšú­n­«ČŐȘș°ŃŒÆŠWșÙ & °ŃŒÆ­È // ¶ÇŠ^­ÈĄG // (1) true:­«ČŐ«áȘș Url function DJMakeURL(sPage) { var newURL = ''; var headUrl = ''; var tmpUrl = ''; var argv = DJMakeURL.arguments; var argc = DJMakeURL.arguments.length; if( argc 0 || argv[0].toUpperCase().indexOf('.ASP.HTM') > 0 ) { if (argv[0].indexOf('?') '/z/zc/zcw/zcw.djhtm?A=2330&B=W' // (2) /z/zc/czc0_2330_W.djbcd --> '/z/zc/czc0.djbcd?a=2330&B=W' // (3) /z/zc/czc0_2330_W.djbcd?C=99&D=A --> '/z/zc/czc0.djbcd?a=2330&B=W&C=99&D=A' // °ŃŒÆ»Ą©úĄG // (1) sUrl:¶Ç€JOld DJ-Ca
+RAW HEAD:  //replaceŠrŠê(ŠPasp„ÎȘk) function replaceString (s,s1,s2) {  	 if (s.length == 0 || s1.length == 0) 	  return s; 	  	 // process head 	 if (s.indexOf(s1) == 0)  	  s = s2 + s.substr(s1.length, s.length - s1.length);  	  	 // process tail 	 if (s.lastIndexOf(s1) == s.length - s2.length) 	  s = s.substr(0, s.length - s1.length) + s2; 	  	 // process middle  	 var arrS = s.split(s1); 	  	 if (arrS.length == 1) 	  return s; 	  	 var result = "";  	 var nLen = arrS.length; 	 for (i=0 ; i < nLen ; i++) { 	     result +=  arrS [i]; 	      	     if (i != nLen - 1) 	      result += s2; 	    }         return result; }  //„h±ŒȘĆ„Ő function trim(s) { 	 	s += ""; 		 	if (s.length == 0) 		return s;     	var b = 0; 	var e = s.length - 1; 	 	while (s.substr(b, 1) == " " && b < s.length - 1) b++; 	while (s.substr(e, 1) == " " && e != 0) e--; 	 	if (b == s.length) // all blank 	return ""; 	 	return s.substr(b, e- b + 1); }     // „ŰȘșĄGŽÀŽ« URL €€Șș°ŃŒÆ (€äŽ©šâșŰ DJ Cache ŒgȘk) // œdšÒĄG //		(1). /z/zc/zcw_2330.djhtm  --->  /z/zc/zcw_1101.djhtm //		(2). /z/zc/zcw.djhtm?a=2330&ver=2  --->  /z/zc/zcw.djhtm?a=1101&ver=2 //		(3). /z/zc/zcw.djhtm  ·í¶Ç€JȘșŽÀŽ«°ŃŒÆ€ŁŠsŠbźÉ­Ô,ŠÛ°ÊŽÀŽ«±Œ --->  /z/zc/zcw.djhtm?a=1101 //		(4). /z/zc/zcw_2330.djhtm  ·í¶Ç€JȘșŽÀŽ«°ŃŒÆ€ŁŠsŠbźÉ­Ô,ŠÛ°ÊŽÀŽ«±Œ --->  /z/zc/zcw.djhtm?a=2330&b=W // °ŃŒÆ»Ą©úĄG //		(1) sUrl:¶Ç€JȘșurl //		(2) sParam:­nŽÀŽ«Șș°ŃŒÆŠWșÙ,Šp:A or Ver //		(3) sValue:­nŽÀŽ«Șș°ŃŒÆ­È,Šp:2330(ȘŃž
+======================================================================
+https://fund.cathaylife.com.tw/w/HTML/SELECT.DJHTM
+status=200 type=text/html;Charset=big5 len=18177
+tr=7 table=2 iframe=0 script=23
+ref: /JustPlugin/js/polyFill.js
+ref: /JustPlugin/dataTables/1.10.12/just.dataTables.extend.js
+ref: /w/js/wfund.js
+ref: /JustPlugin/js/output.js
+ref: /JustPlugin/js/common.js
+ref: /w/js/SU.js
+ref: /w/js/jsonCombine/jsoncombox.js?r=20251216-11
+ref: /w/html/SelectJS.js
+ref: /w/html/config.js
+ref: /w/js/output.js
+ref: /w/js/jquery-plugin/typeahead.js
+ref: /w/js/SD.js
+hint: oLanguage: { "sUrl": "/JustPlugin/dataTables/1.10.12/dataTables.zh-tw.txt" },
+TEXT:  基金快搜 --> 原幣 台幣 附註 註1： 投資標的有無收益分配/撥回資產及其分配頻率係按投資標的公開說明書/投資人須知/商品說明書所載為準；若該投資標的具有收益分配/撥回資產，其約定之給付方式詳見商品資訊。 註2： 投資標的績效皆為含息報酬。所有績效，均為過去績效，不代表未來之績效表現，亦不保證投資標的之最低投資收益。 註3： 依主管機關規定，若委託投資帳戶成立未滿半年者，將不提供相關報酬率資料。亦不提供夏普值。 註4： 委託投資帳戶的Beta值顯示為N/A。 註5： 上述資料僅供參考用途，本公司自當盡力提供正確訊息，但如有錯漏或疏忽，本公司或關係企業與其任何董事或任何受僱人，恕不負任何法律責任。 
+RAW HEAD: <!DOCTYPE html> <html> <head> <title>基金快搜</title> <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" /> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta http-equiv="Cache-Control" content="no-cache" /> <meta http-equiv="Expires" content="0" /> <meta HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=big5"> <meta HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE"> <script nonce="e398eed75d7e209f893acf7241fc0dde5cac3326218bffc8a8bb8785131cf116">window.CSP_NONCE = 'e398eed75d7e209f893acf7241fc0dde5cac3326218bffc8a8bb8785131cf116';</script> <script nonce="e398eed75d7e209f893acf7241fc0dde5cac3326218bffc8a8bb8785131cf116" src="/JustPlugin/modernizr/GetJustPlugin.djjs?a=40"></script> <script nonce="e398eed75d7e209f893acf7241fc0dde5cac3326218bffc8a8bb8785131cf116" src="/JustPlugin/js/polyFill.js"></script> <script nonce="e398eed75d7e209f893acf7241fc0dde5cac3326218bffc8a8bb8785131cf116" src="/JustPlugin/jquery-plugin/GetJustPlugin.djjs?a=18"></script> <script nonce="e398eed75d7e209f893acf7241fc0dde5cac3326218bffc8a8bb8785131cf116" src="/JustPlugin/bs/5.0.2/js/GetJustPlugin.djjs?a=90"></script> <script nonce="e398eed75d7e209f893acf7241fc0dde5cac3326218bffc8a8bb8785131cf116" src="/JustPlugin/bs/5.0.2/js/GetJustPlugin.djjs?a=1.2"></script> <link rel="stylesheet" href="/JustPlugin/bs/3.3.7/css/GetJustPlugin.djcss?a=2.2"> <link rel="stylesheet" href="/JustPlugin/bs/5.0.2/css/GetJustPlugin.djcss?a=2.31"> <script nonce="e398eed75d7e209f89
+======================================================================
+https://esunlifevul.moneydj.com/w/HTML/SELECT.DJHTM
+status=200 type=text/html;Charset=big5 len=18647
+tr=1 table=1 iframe=0 script=20
+ref: /JustPlugin/js/polyFill.js
+ref: /JustPlugin/dataTables/1.10.12/just.dataTables.extend.js
+ref: /w/js/wfund.js
+ref: /JustPlugin/js/output.js
+ref: /JustPlugin/js/common.js
+ref: /w/js/SU.js
+ref: /w/js/jsonCombine/jsonCombox.js
+ref: /w/html/SelectJS.js
+ref: /w/html/config.js
+ref: /w/js/output.js
+ref: /w/js/SD.js
+hint: oLanguage: { "sUrl":"/JustPlugin/dataTables/1.10.12/dataTables.zh-tw.txt" },
+TEXT:  基金快搜 查看我的最愛 --依風險等級查詢-- RR1 RR2 RR3 RR4 RR5 依一般/停泊查詢: 一般 依一般/停泊查詢: 停泊 依前置/循環/停泊查詢: 前置 依前置/循環/停泊查詢: 循環 依前置/循環/停泊查詢: 停泊 --依銷售狀態查詢-- 不適用112/07/01後生效之保單 停售 適用新契約之保單 原幣 台幣 
+RAW HEAD: <!DOCTYPE html> <html> <head> <title>基金快搜</title> <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" /> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta http-equiv="Cache-Control" content="no-cache" /> <meta http-equiv="Expires" content="0" /> <meta HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=big5"> <meta HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE"> <script src="/JustPlugin/modernizr/GetJustPlugin.djjs?a=40"></script> <script src="/JustPlugin/js/polyFill.js"></script> <script src="/JustPlugin/jquery-plugin/GetJustPlugin.djjs?a=10"></script> <script src="/JustPlugin/bs/5.0.2/js/GetJustPlugin.djjs?a=1.2"></script> <script src="/JustPlugin/bs/5.0.2/js/GetJustPlugin.djjs?a=90"></script> <link rel="stylesheet" href="/JustPlugin/bs/5.0.2/css/GetJustPlugin.djcss?a=2.31"> <link rel="stylesheet" href="/JustPlugin/bs/3.3.7/css/GetJustPlugin.djcss?a=2"> <style>.modal-backdrop.show{opacity:.5}.modal.show{display:block}</style> <script type="text/javascript" src="/JustPlugin/dataTables/1.10.12/GetJustPlugin.djjs?a=5"></script> <script type="text/javascript" src="/JustPlugin/dataTables/1.10.12/GetJustPlugin.djjs?a=5.1"></script> <link rel="stylesheet" type="text/css" href="/JustPlugin/dataTables/1.10.12/GetJustPlugin.djcss?a=6"> <script type="text/javascript" src="/JustPlugin/dataTables/1.10.12/just.dataTables.extend.js" charset="utf-8"></script> <script type="text/javascript" src="/JustPlugin/dataTables/fixedColumns/G
