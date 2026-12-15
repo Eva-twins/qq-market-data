@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T03:05+00:00",
+ "at": "2026-12-15T03:02+00:00",
  "log": [
   "U1 OK 2026-10 679KB",
   "U5 OK 2026-10 699KB",
@@ -29,7 +29,7 @@
   "T2 頁面找到 1 個月報網址",
   "T2 OK 2026-11 1208KB",
   "U20 OK 2026-10 680KB",
-  "U10 OK 2026-10 490KB",
+  "U10 OK 2026-11 543KB",
   "U18 OK 2026-11 519KB",
   "U3 OK 2026-11 504KB",
   "U17 OK 2026-11 490KB",
@@ -59,7 +59,7 @@
   "T7 解析 2026-10 合計 100.0",
   "T2 解析 2026-11 合計 100.0",
   "U20 解析 2026-10 合計 100.0",
-  "U10 解析 2026-10 合計 100.0",
+  "U10 解析 2026-11 合計 100.0",
   "U18 解析 2026-11 合計 100.0",
   "U3 解析 2026-11 合計 100.0",
   "U17 解析 2026-11 合計 100.0",
@@ -226,7 +226,7 @@
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MFD00010",
     "status": 200,
-    "len": 14628,
+    "len": 14626,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261211_025656/月報-MFD10-11511.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043855/子標的費用-MFD10-11512.pdf",
@@ -238,7 +238,7 @@
    {
     "page": "https://mlivul.moneydj.com/W/WFV/WFV01.DJHTM?A=MFD00010",
     "status": 200,
-    "len": 14628,
+    "len": 14626,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261211_025656/月報-MFD10-11511.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043855/子標的費用-MFD10-11512.pdf",
@@ -292,7 +292,7 @@
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MDI00010",
     "status": 200,
-    "len": 14389,
+    "len": 14393,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261211_025540/月報-MDI10-11511.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043525/子標的費用-MDI10-11512.pdf",
@@ -304,7 +304,7 @@
    {
     "page": "https://mlivul.moneydj.com/W/WFV/WFV01.DJHTM?A=MDI00010",
     "status": 200,
-    "len": 14389,
+    "len": 14393,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261211_025540/月報-MDI10-11511.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043525/子標的費用-MDI10-11512.pdf",
