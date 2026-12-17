@@ -1,21 +1,21 @@
 {
- "at": "2026-12-16T02:12+00:00",
+ "at": "2026-12-17T02:04+00:00",
  "log": [
-  "U1 OK 2026-10 679KB",
-  "U5 OK 2026-10 699KB",
-  "U7 OK 2026-10 587KB",
-  "U16 OK 2026-10 554KB",
-  "U2 OK 2026-11 1090KB",
-  "U15 OK 2026-11 1050KB",
-  "U6 OK 2026-11 1036KB",
-  "U14 OK 2026-11 1038KB",
-  "U13 OK 2026-10 523KB",
-  "U11 OK 2026-10 351KB",
-  "U12 OK 2026-10 349KB",
-  "U4 OK 2026-10 336KB",
-  "U9 OK 2026-10 654KB",
-  "U8 OK 2026-10 673KB",
-  "T5 OK 2026-10 583KB",
+  "U1 OK 2026-11 647KB",
+  "U5 OK 2026-11 678KB",
+  "U7 OK 2026-11 580KB",
+  "U16 OK 2026-11 545KB",
+  "U2 OK 2026-11 393KB",
+  "U15 OK 2026-11 392KB",
+  "U6 OK 2026-11 464KB",
+  "U14 OK 2026-11 407KB",
+  "U13 OK 2026-11 505KB",
+  "U11 OK 2026-11 359KB",
+  "U12 OK 2026-11 357KB",
+  "U4 OK 2026-11 346KB",
+  "U9 OK 2026-11 661KB",
+  "U8 OK 2026-11 680KB",
+  "T5 OK 2026-11 577KB",
   "U19 OK 2026-11 533KB",
   "T8 非PDF或404 https://www.twfhclife.com.tw/wp-content/uploads/%E6%9C%88%E5%A0%B1-%E8%87%BA%E9%8A%80%E4%B",
   "T8 OK 2026-10 542KB",
@@ -24,9 +24,8 @@
   "T9 OK 2026-10 560KB",
   "T10 頁面找到 1 個月報網址",
   "T10 OK 2026-10 622KB",
-  "T7 頁面找到 0 個月報網址",
-  "T7 月份不符（不是 2026-11／2026-10）https://invest.fubonlife.com.tw/api/publish/assetDiaFile/767b931c-d51c",
-  "T7 沒有取得新月報",
+  "T7 頁面找到 1 個月報網址",
+  "T7 OK 2026-10 562KB",
   "T2 頁面找到 1 個月報網址",
   "T2 OK 2026-11 1208KB",
   "U20 OK 2026-10 680KB",
@@ -35,27 +34,29 @@
   "U3 OK 2026-11 504KB",
   "U17 OK 2026-11 490KB",
   "T1 OK 2026-11 586KB",
-  "U1 解析 2026-10 合計 100.0",
-  "U5 解析 2026-10 合計 100.0",
-  "U7 解析 2026-10 合計 100.0",
-  "U16 解析 2026-10 合計 100.0",
-  "U2 解析 2026-11 合計 100.0",
+  "U1 解析 2026-11 合計 100.0",
+  "U5 解析 2026-11 合計 100.0",
+  "U7 解析 2026-11 合計 100.0",
+  "U16 解析 2026-11 合計 100.0",
+  "U2 解析 2026-11 合計 99.0",
   "U15 解析 2026-11 合計 100.0",
   "U6 解析 2026-11 合計 100.0",
   "U14 解析 2026-11 合計 100.0",
-  "U13 解析 2026-10 合計 100.0",
-  "U11 解析 2026-10 合計 100.0",
-  "U12 解析 2026-10 合計 100.0",
-  "U4 解析 2026-10 合計 100.0",
-  "U9 解析 2026-10 合計 100.0",
-  "U8 解析 2026-10 合計 100.0",
-  "T5 解析 2026-10 合計 100.0",
+  "U13 解析 2026-11 合計 100.0",
+  "U11 解析 2026-11 合計 100.0",
+  "U12 解析 2026-11 合計 100.0",
+  "U4 解析 2026-11 合計 100.0",
+  "U9 解析 2026-11 合計 100.0",
+  "U8 解析 2026-11 合計 100.0",
+  "T5 解析 2026-11 合計 100.0",
   "U19 解析沒有產生結果",
   "T8 解析 2026-10 合計 100.0",
   "T4 解析 2026-11 合計 100.0",
   "T9 解析 2026-10 合計 100.0",
   "T10 配置圖 OCR 成功 12 類",
   "T10 解析 2026-10 合計 100.0",
+  "T7 配置圖 OCR 成功 12 類",
+  "T7 解析 2026-10 合計 100.0",
   "T2 解析 2026-11 合計 100.0",
   "U20 解析 2026-10 合計 100.0",
   "U10 解析 2026-11 合計 100.0",
@@ -97,8 +98,32 @@
   },
   "fb_T7": {
    "url": "https://invest.fubonlife.com.tw/funds/overview/DIA/45/FBD12",
-   "anchors": [],
-   "api": [],
+   "anchors": [
+    {
+     "t": "財務報表_富多利.pdf\n月報_富多利(富邦投信)_11510.pdf\n收益分配來源_富多利(富邦投信)_11510.pdf",
+     "h": null
+    },
+    {
+     "t": "月報_富多利(富邦投信)_11510.pdf",
+     "h": null
+    },
+    {
+     "t": "財務報表_富多利.pdf\n\n\n\n 月報_富多利(富邦投信)_11510.pdf\n\n\n\n 收益分配來源_富多利(富邦投信)_11510.pdf",
+     "h": null
+    },
+    {
+     "t": "月報_富多利(富邦投信)_11510.pdf",
+     "h": null
+    }
+   ],
+   "api": [
+    {
+     "u": "https://invest.fubonlife.com.tw/api/discretionary/getDiscretionaryInfo",
+     "nm": "月報_富多利(富邦投信)_11510.pdf",
+     "ref": "/api/publish/assetDiaFile/8d64b532-eb3c-45f7-b04a-965ee9c0a611.pdf",
+     "items": "[('fileName', '月報_富多利(富邦投信)_11510.pdf'), ('filePath', '/api/publish/assetDiaFile/8d64b532-eb3c-45f7-b04a-965ee9c0a611.pdf')]"
+    }
+   ],
    "reqs": []
   },
   "fb_T10": {
@@ -179,6 +204,24 @@
     "本帳戶成立於 2017/07/18，統計至 2026/10/30，本帳戶持有子基金"
    ]
   },
+  "scale_T7": {
+   "len": 2842,
+   "hit": [],
+   "head": [
+    "富邦人壽委託富邦投信-富多利月提解全權委託投資帳戶",
+    "(全權委託帳戶之資產撥回機制來源可能為本金)(撥回率 全球組合型全權委託帳戶",
+    "或撥回金額非固定)",
+    "本文資料來源由富邦投信提供，資料日期：115.10.30",
+    " 帳戶基本資料",
+    " 每月資產撥回紀錄  帳戶組合績效",
+    "年/月 2026/05 2026/06 2026/07 2026/08 2026/09 2026/10",
+    "每單位資產",
+    "撥回金額 0.0458 0.0458 0.0458 0.0458 0.0458 0.0458",
+    "(新臺幣元)",
+    " 投資展望與經理人評論",
+    "本帳戶成立於 2020/12/16，統計至 2026/10/30，本帳戶持有子基金"
+   ]
+  },
   "U3": [
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MFD00010",
@@ -249,7 +292,7 @@
    {
     "page": "https://mlivul.moneydj.com/w/wfv/wfv01.djhtm?a=MDI00010",
     "status": 200,
-    "len": 14391,
+    "len": 14393,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261211_025540/月報-MDI10-11511.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043525/子標的費用-MDI10-11512.pdf",
@@ -261,7 +304,7 @@
    {
     "page": "https://mlivul.moneydj.com/W/WFV/WFV01.DJHTM?A=MDI00010",
     "status": 200,
-    "len": 14391,
+    "len": 14393,
     "links": [
      "https://mlivul.moneydj.com/savefile/discretionary/20261211_025540/月報-MDI10-11511.pdf",
      "https://mlivul.moneydj.com/savefile/discretionary/20261130_043525/子標的費用-MDI10-11512.pdf",
@@ -395,6 +438,102 @@
      ]
     ],
     "sum": 100.0
+   }
+  ],
+  "ocr_txt_T7_im-000_o.png": "",
+  "ocr_txt_T7_im-000_x2.png": "",
+  "ocr_txt_T7_im-000_th.png": "ee IP,    =       |  \"\n|\ni}\nI\naa. |          i  a!\n",
+  "ocr_txt_T7_im-000_inv.png": "",
+  "ocr_txt_T7_im-001_o.png": "",
+  "ocr_txt_T7_im-001_x2.png": "",
+  "ocr_txt_T7_im-001_th.png": "ee IP,    =       |  \"\n|\ni}\nI\naa. |          i  a!\n",
+  "ocr_txt_T7_im-001_inv.png": "",
+  "ocr_txt_T7_im-002_o.png": "",
+  "ocr_txt_T7_im-002_x2.png": "",
+  "ocr_txt_T7_im-002_th.png": "ee IP,    =       |  \"\n|\ni}\nI\naa. |          i  a!\n",
+  "ocr_txt_T7_im-002_inv.png": "",
+  "ocr_txt_T7_im-003_o.png": "To   _宮多和釘淨值(押解前)--左輻   Senta\n\n14.0\n\n13.0\n\n120\n\n11.9\n\nwo!\n\n20\n\n80\n\n70\n\n2020/12 20210  2022mMe 202808 20244  2008M2 2028r12 2028N0\n",
+  "ocr_txt_T7_im-003_x2.png": "       Bens aieee)--=m        Bene ea\n\n14.0                                                                                                        Bh te\n\n12.0                                                      nf\n\n129                                 RON,     ee\n\n11.0        —                         —_        Sy\n\n10.0 AA      Ge\n\n8.0\n\n7.0                                                     |\n222",
+  "ocr_txt_T7_im-003_th.png": "16.0                     BONO EGE S)--=m               mo!\nme        FW                     一       :              Pag ated Het,                   Pint\n;                                       me SF      oo    a    s                       oe! 從                      “ie          qe\n8.0                            還            Pom                 he\nHs   om al ged wert         聲                       ",
+  "ocr_txt_T7_im-003_inv.png": "15.0   SOAP EGF R)--—e   Bone\n\n14.0\n\n12.0\n\n12.0\n11.0\n\n10.0\n\n|\n\n8.0\n\n7.0                    ,\n2020012 2021/0 222m™R #202908 20244 2025W02 202812 2026/10\n",
+  "ocr_txt_T7_im-004_o.png": "150                  一富多利淨值(提解前)--左崗              一富多利淨值\n14.0\n\n13.0\n\n12.0\n\n11.0\n\n全\n\n10.0\n\n9.0\n\n8.0\n\n7.0\n\n2020/12 2024/10 2022/08 2023/06 2024/04 2025/02 2025/12 2026/10\n",
+  "ocr_txt_T7_im-004_x2.png": "15.0             一罕多利淨值(提解前)--左還          一富多利淨值\n14.0\n13.0\n12.0\n11.0\n.  shonin\n\n10.0                                                               é,\n\n9.0\n\n8.0\n\n7.0\n\n2020/12            2021/10            2022/08            2023/06             2024/04             2025/02            2025/12            2026/10\n",
+  "ocr_txt_T7_im-004_th.png": "15.0             一富多利淨值(提解前)--左還          一窩多利淨值\n14.0\n13.0\n12.0\n11.0\n6 Ne\n10.0             )\n9.0\n8.0\n7.0\n2020/12 2021/10 #2022/08 #### 2023/06 2024/04 2025/02 2025/12 2076/10\n",
+  "ocr_txt_T7_im-004_inv.png": "15.0             一井多利淨值(提解前)--左還          一富多利淨值\n14.0\n13.0\n12.0\n11.0\n,  shonin\n\n10.0                                                               ,\n\n9.0\n\n8.0\n\n7.0\n\n2020/12            2021/10            2022/08            2023/06             2024/04             2025/02            2025/12            2026/10\n",
+  "ocr_txt_T7_im-006_o.png": "和 富邦投信    富邦證券投資信託股份有限公司 台北市10557敦化南路一段108號8機 0800.070-388 www:fuboncom 。【富邦投信獨立經營管理】\n",
+  "ocr_txt_T7_im-006_x2.png": "(3 SRE  CIEARRISHDAIRAR  AdktH105578(LK—F1008R8IR 。 0800-070-388 — wwwfuboncom ”【富邦投信獨立經營管理】\n",
+  "ocr_txt_T7_im-006_th.png": "中)  = PRE        MEE REEMA RAS] © Sorh 108579 10B8ReB —-0800-070-388 — wwwfuboncom = [SHMA MEE AST\n",
+  "ocr_txt_T7_im-006_inv.png": "選,富存投信 Dy\n",
+  "ocr_txt_T7_im-010_o.png": "",
+  "ocr_txt_T7_im-010_x2.png": "",
+  "ocr_txt_T7_im-010_th.png": "ee IP,    =       |  \"\n|\ni}\nI\naa. |          i  a!\n",
+  "ocr_txt_T7_im-010_inv.png": "",
+  "ocr_txt_T7_im-012_o.png": "RT\nSRR\n\nCS =)\nBee BLS\nSBR  — §.36\n\n新與市場值479\nBBS 442\n\nPRR MR 3.44\nIRS 2D\nTHESE 2.16\n\nmame 861.02\nBORA 6.26\n",
+  "ocr_txt_T7_im-012_x2.png": "ER BBR\nSUR\n\nBe\neR 4S\nSER @ @ @ 8.36\n\ncel tc Oi)\nMESH 442\n\nPRR MSR S44\nmmIse 2.82\nTeme 2.16\n\nMate 8 8=«61.02\nBARTS g.26\n",
+  "ocr_txt_T7_im-012_th.png": "2m                                                                                                                                                             25. 1\nPRR MBS                                                                                                        18.30\n會次股票                                          16.28\nGe HERA                                      13.83\n@2Bhs          ",
+  "ocr_txt_T7_im-012_inv.png": "Paget ord                                                                                                18.28\nME in                              4.42\nPERSE MESERE Late                         3.44\na ei                       2.82\nmile            1.02\n",
+  "ocr_txt_T7_im-013_o.png": "SERRAS                                                                                                              28.1\n人金球投資等級倘券                                                                            18.90\n\n台灣股栗                                                                     15.28\n亞洲股栗                                                              13.53\n美國股票                           5.36\n",
+  "ocr_txt_T7_im-013_x2.png": "= BRAG                                                                                                                           28.1\n金球投資等級倘券                                                                                    18.90\n台灣股林                                                                     15.28\nco Age                                                              13.53\n美國股票           ",
+  "ocr_txt_T7_im-013_th.png": "= BAG Se                                                                                                                           28.1\nShige Sais                                                                                    18.90\n台灣股林                                                                     15.28\nco Ae                                                              13.53\n>a BRAS Se  ",
+  "ocr_txt_T7_im-013_inv.png": "= BRAG                                                                                                                           28.1\nShia eS ie                                                                                    18.90\n台灣股栗                                                                     15.28\n亞洲股評                                                              13.53\n美國股權           ",
+  "ocr_txt_T7_im-018_o.png": "        ,\n",
+  "ocr_txt_T7_im-018_x2.png": "        ;\n",
+  "ocr_txt_T7_im-018_th.png": "        ;\n",
+  "ocr_txt_T7_im-018_inv.png": "        加讓\n",
+  "ocr_txt_T7_im-022_o.png": "",
+  "ocr_txt_T7_im-022_x2.png": "",
+  "ocr_txt_T7_im-022_th.png": "ee IP,    =       |  \"\n|\ni}\nI\naa. |          i  a!\n",
+  "ocr_txt_T7_im-022_inv.png": "",
+  "ocr_T7": [
+   {
+    "f": "im-003_inv.png",
+    "rows": 8,
+    "sum": 0
+   },
+   {
+    "f": "im-004_o.png",
+    "rows": 8,
+    "sum": 0
+   },
+   {
+    "f": "im-004_x2.png",
+    "rows": 9,
+    "sum": 0
+   },
+   {
+    "f": "im-004_th.png",
+    "rows": 9,
+    "sum": 0
+   },
+   {
+    "f": "im-004_inv.png",
+    "rows": 9,
+    "sum": 0
+   },
+   {
+    "f": "im-012_th.png",
+    "rows": 10,
+    "sum": 0
+   },
+   {
+    "f": "im-013_o.png",
+    "rows": 12,
+    "sum": 100.0
+   },
+   {
+    "f": "im-013_x2.png",
+    "rows": 12,
+    "sum": 0
+   },
+   {
+    "f": "im-013_th.png",
+    "rows": 12,
+    "sum": 0
+   },
+   {
+    "f": "im-013_inv.png",
+    "rows": 12,
+    "sum": 0
    }
   ]
  }
