@@ -1,0 +1,22 @@
+name: probe-tii
+on:
+  workflow_dispatch:
+  push:
+    paths: ["scripts/probe_tii.py", ".github/workflows/probe_tii.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq poppler-utils
+      - run: pip install requests xlrd
+      - run: python scripts/probe_tii.py
+      - if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -f data/probe_tii.json; git commit -m "probe tii pivot" || exit 0
+          git pull --rebase; git push
