@@ -1,7 +1,7 @@
 lia: 找不到最新報告連結（頁面可能改版）
-ERROR update_fx 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTAUS&cosd=2015-11-01
 ins: prm 34 bif 34 latest 2026-10 2026-10 (no change)
 sitca: page default 202611 latest option 202611 todo 3
 sitca: snaps 132 latest 2026-11 fails []
 flow: life 46 2023-01 2026-10 inv 34 2024-01 2026-10
 lia: periods 18 new 0 bad [] latest 2026-10
+fx: months 134 latest 2026-12 {'USD': 33.14, 'AUD': 21.4581, 'CNY': 4.9441, 'EUR': 35.4366}
