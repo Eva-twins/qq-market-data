@@ -1,7 +1,6 @@
-ERROR update_ins HTTPConnectionPool(host='pivot.tii.org.tw', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='pivot.tii.org.tw', port=80) at 0x7f785c04ab40>, 'Connection to pivot.tii.org.tw timed out. (connect timeout=90)'))
-ERROR update_flow HTTPConnectionPool(host='pivot.tii.org.tw', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='pivot.tii.org.tw', port=80) at 0x7f785bc73530>, 'Connection to pivot.tii.org.tw timed out. (connect timeout=90)'))
+ERROR update_ins HTTPConnectionPool(host='pivot.tii.org.tw', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='pivot.tii.org.tw', port=80) at 0x7f13530bab40>, 'Connection to pivot.tii.org.tw timed out. (connect timeout=90)'))
+ERROR update_mk 404 Client Error: Not Found for url: https://www.sitca.org.tw/GenericError.html?aspxerrorpath=/ROC/Industry/IN4001.aspx
+ERROR update_flow HTTPConnectionPool(host='pivot.tii.org.tw', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='pivot.tii.org.tw', port=80) at 0x7f13530bb7d0>, 'Connection to pivot.tii.org.tw timed out. (connect timeout=90)'))
 lia: 找不到最新報告連結（頁面可能改版）
-sitca: page default 202611 latest option 202611 todo 3
-sitca: snaps 132 latest 2026-11 fails []
 lia: periods 18 new 0 bad [] latest 2026-10
 fx: months 134 latest 2026-12 {'USD': 33.04, 'AUD': 21.5586, 'CNY': 4.9472, 'EUR': 35.3891}
